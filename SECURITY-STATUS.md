@@ -5,15 +5,15 @@ found by `composer audit`, `npm audit` and [Trivy](https://trivy.dev). A release
 this file as it was when it was tagged. Written every week by
 [a scheduled workflow](.github/workflows/security-status.yml) - do not edit by hand.
 
-Updated: 2026-11-23 15:39 UTC
+Updated: 2026-11-30 16:32 UTC
 
-Main at: `39fe4da`
+Main at: `52b6f97`
 
 | Source | Critical | High | Medium | Low | Unknown |
 |--------|---------:|-----:|-------:|----:|--------:|
 | PHP · ci4/composer.lock | 0 | 0 | 0 | 0 | 1 |
 | JavaScript · vue/package-lock.json | 0 | 0 | 2 | 0 | 0 |
-| Image · 4spaces/kubernetes-service-orchestrator:dev | 89 | 92 | 115 | 52 | 1 |
+| Image · 4spaces/kubernetes-service-orchestrator:dev | 89 | 110 | 127 | 61 | 1 |
 
 ## PHP · ci4/composer.lock
 
@@ -130,9 +130,27 @@ Main at: `39fe4da`
 | critical | [CVE-2026-126714](https://avd.aquasec.com/nvd/cve-2026-126714) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Partially overwritten session files can lead to remote code execution |
 | critical | [CVE-2026-129289](https://avd.aquasec.com/nvd/cve-2026-129289) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM request smuggling through an unread HTTP request body) |
 | critical | [CVE-2026-129496](https://avd.aquasec.com/nvd/cve-2026-129496) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Timezone cache use-after-free can lead to remote  code execution |
-| high | [CVE-2026-106023](https://avd.aquasec.com/nvd/cve-2026-106023) | apache2 | 2.4.69-r0 | 2.4.71-r0 | httpd: httpd: Denial of Service via NULL pointer dereference in mod_md |
+| high | [CVE-2026-106023](https://avd.aquasec.com/nvd/cve-2026-106023) | apache2 | 2.4.69-r0 | 2.4.71-r0 | mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md |
+| high | [CVE-2026-11979](https://avd.aquasec.com/nvd/cve-2026-11979) | libxml2 | 2.13.9-r2 | 2.13.9-r5 | libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow |
+| high | [CVE-2026-86138](https://avd.aquasec.com/nvd/cve-2026-86138) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow |
+| high | [CVE-2026-86139](https://avd.aquasec.com/nvd/cve-2026-86139) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Integer overflow in xmlURIEscapeStr may lead to arbitrary code execution |
+| high | [CVE-2026-86140](https://avd.aquasec.com/nvd/cve-2026-86140) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements |
+| high | [CVE-2026-86142](https://avd.aquasec.com/nvd/cve-2026-86142) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation |
+| high | [CVE-2026-86143](https://avd.aquasec.com/nvd/cve-2026-86143) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks |
 | high | [CVE-2026-86144](https://avd.aquasec.com/nvd/cve-2026-86144) | libxml2 | 2.13.9-r2 | 2.13.9-r3 | libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation. |
+| high | [CVE-2026-11979](https://avd.aquasec.com/nvd/cve-2026-11979) | libxml2-dev | 2.13.9-r2 | 2.13.9-r5 | libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow |
+| high | [CVE-2026-86138](https://avd.aquasec.com/nvd/cve-2026-86138) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow |
+| high | [CVE-2026-86139](https://avd.aquasec.com/nvd/cve-2026-86139) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Integer overflow in xmlURIEscapeStr may lead to arbitrary code execution |
+| high | [CVE-2026-86140](https://avd.aquasec.com/nvd/cve-2026-86140) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements |
+| high | [CVE-2026-86142](https://avd.aquasec.com/nvd/cve-2026-86142) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation |
+| high | [CVE-2026-86143](https://avd.aquasec.com/nvd/cve-2026-86143) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks |
 | high | [CVE-2026-86144](https://avd.aquasec.com/nvd/cve-2026-86144) | libxml2-dev | 2.13.9-r2 | 2.13.9-r3 | libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation. |
+| high | [CVE-2026-11979](https://avd.aquasec.com/nvd/cve-2026-11979) | libxml2-utils | 2.13.9-r2 | 2.13.9-r5 | libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow |
+| high | [CVE-2026-86138](https://avd.aquasec.com/nvd/cve-2026-86138) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow |
+| high | [CVE-2026-86139](https://avd.aquasec.com/nvd/cve-2026-86139) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Integer overflow in xmlURIEscapeStr may lead to arbitrary code execution |
+| high | [CVE-2026-86140](https://avd.aquasec.com/nvd/cve-2026-86140) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements |
+| high | [CVE-2026-86142](https://avd.aquasec.com/nvd/cve-2026-86142) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation |
+| high | [CVE-2026-86143](https://avd.aquasec.com/nvd/cve-2026-86143) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks |
 | high | [CVE-2026-86144](https://avd.aquasec.com/nvd/cve-2026-86144) | libxml2-utils | 2.13.9-r2 | 2.13.9-r3 | libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation. |
 | high | [CVE-2026-127960](https://avd.aquasec.com/nvd/cve-2026-127960) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Denial of service through folded HTTP response headers |
 | high | [CVE-2026-128064](https://avd.aquasec.com/nvd/cve-2026-128064) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Mixed-case HTTPS and FTPS URLs can expose data in plaintext |
@@ -239,9 +257,21 @@ Main at: `39fe4da`
 | medium | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | libcrypto3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
 | medium | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | libcrypto3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | medium | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | libcrypto3 | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
+| medium | [CVE-2026-124317](https://avd.aquasec.com/nvd/cve-2026-124317) | libexpat | 2.10.0-r0 | 2.11.0-r0 | libexpat through 2.10.0 contains an out-of-bounds read vulnerability i ... |
+| medium | [CVE-2026-128241](https://avd.aquasec.com/nvd/cve-2026-128241) | libexpat | 2.10.0-r0 | 2.11.0-r0 | The xmlwf tool in libexpat through 2.10.0 contains a symlink following ... |
+| medium | [CVE-2026-134703](https://avd.aquasec.com/nvd/cve-2026-134703) | libexpat | 2.10.0-r0 | 2.11.0-r0 | libexpat through 2.10.0 contains an improper Unicode handling vulnerab ... |
 | medium | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | libssl3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
 | medium | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | libssl3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | medium | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | libssl3 | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
+| medium | [CVE-2026-0990](https://avd.aquasec.com/nvd/cve-2026-0990) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via uncontrolled recursion in XML catalog processing |
+| medium | [CVE-2026-1757](https://avd.aquasec.com/nvd/cve-2026-1757) | libxml2 | 2.13.9-r2 | 2.13.9-r5 | libxml2: Memory Leak Leading to Local Denial of Service in xmllint Interactive Shell |
+| medium | [CVE-2026-86137](https://avd.aquasec.com/nvd/cve-2026-86137) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup |
+| medium | [CVE-2026-0990](https://avd.aquasec.com/nvd/cve-2026-0990) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via uncontrolled recursion in XML catalog processing |
+| medium | [CVE-2026-1757](https://avd.aquasec.com/nvd/cve-2026-1757) | libxml2-dev | 2.13.9-r2 | 2.13.9-r5 | libxml2: Memory Leak Leading to Local Denial of Service in xmllint Interactive Shell |
+| medium | [CVE-2026-86137](https://avd.aquasec.com/nvd/cve-2026-86137) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup |
+| medium | [CVE-2026-0990](https://avd.aquasec.com/nvd/cve-2026-0990) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via uncontrolled recursion in XML catalog processing |
+| medium | [CVE-2026-1757](https://avd.aquasec.com/nvd/cve-2026-1757) | libxml2-utils | 2.13.9-r2 | 2.13.9-r5 | libxml2: Memory Leak Leading to Local Denial of Service in xmllint Interactive Shell |
+| medium | [CVE-2026-86137](https://avd.aquasec.com/nvd/cve-2026-86137) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup |
 | medium | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
 | medium | [CVE-2026-95691](https://avd.aquasec.com/nvd/cve-2026-95691) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing |
 | medium | [CVE-2026-95692](https://avd.aquasec.com/nvd/cve-2026-95692) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV |
@@ -338,7 +368,7 @@ Main at: `39fe4da`
 | medium | [CVE-2026-129538](https://avd.aquasec.com/nvd/cve-2026-129538) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-CGI out-of-bounds read and write during PATH_INFO correction |
 | medium | [CVE-2026-97054](https://avd.aquasec.com/nvd/cve-2026-97054) | stdlib | v1.27.3 | 1.26.11, 1.27.4 | net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests |
 
-<details><summary>53 low or unknown</summary>
+<details><summary>62 low or unknown</summary>
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
@@ -346,6 +376,15 @@ Main at: `39fe4da`
 | low | [CVE-2026-88823](https://avd.aquasec.com/nvd/cve-2026-88823) | libcrypto3 | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Message authentication bypass via zero-length AAD update |
 | low | [CVE-2026-88822](https://avd.aquasec.com/nvd/cve-2026-88822) | libssl3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection |
 | low | [CVE-2026-88823](https://avd.aquasec.com/nvd/cve-2026-88823) | libssl3 | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Message authentication bypass via zero-length AAD update |
+| low | [CVE-2026-0989](https://avd.aquasec.com/nvd/cve-2026-0989) | libxml2 | 2.13.9-r2 | 2.13.9-r5 | libxml2: Unbounded RelaxNG Include Recursion Leading to Stack Overflow |
+| low | [CVE-2026-0992](https://avd.aquasec.com/nvd/cve-2026-0992) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via crafted XML catalogs |
+| low | [CVE-2026-86141](https://avd.aquasec.com/nvd/cve-2026-86141) | libxml2 | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt |
+| low | [CVE-2026-0989](https://avd.aquasec.com/nvd/cve-2026-0989) | libxml2-dev | 2.13.9-r2 | 2.13.9-r5 | libxml2: Unbounded RelaxNG Include Recursion Leading to Stack Overflow |
+| low | [CVE-2026-0992](https://avd.aquasec.com/nvd/cve-2026-0992) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via crafted XML catalogs |
+| low | [CVE-2026-86141](https://avd.aquasec.com/nvd/cve-2026-86141) | libxml2-dev | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt |
+| low | [CVE-2026-0989](https://avd.aquasec.com/nvd/cve-2026-0989) | libxml2-utils | 2.13.9-r2 | 2.13.9-r5 | libxml2: Unbounded RelaxNG Include Recursion Leading to Stack Overflow |
+| low | [CVE-2026-0992](https://avd.aquasec.com/nvd/cve-2026-0992) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via crafted XML catalogs |
+| low | [CVE-2026-86141](https://avd.aquasec.com/nvd/cve-2026-86141) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service due to NULL pointer dereference in xmlRegNewParserCtxt |
 | low | [CVE-2026-88822](https://avd.aquasec.com/nvd/cve-2026-88822) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection |
 | low | [CVE-2026-88823](https://avd.aquasec.com/nvd/cve-2026-88823) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: OpenSSL: Message authentication bypass via zero-length AAD update |
 | low | [CVE-2026-88822](https://avd.aquasec.com/nvd/cve-2026-88822) | openssl-dev | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection |
