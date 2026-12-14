@@ -5,25 +5,48 @@ found by `composer audit`, `npm audit` and [Trivy](https://trivy.dev). A release
 this file as it was when it was tagged. Written every week by
 [a scheduled workflow](.github/workflows/security-status.yml) - do not edit by hand.
 
-Updated: 2026-12-07 16:38 UTC
+Updated: 2026-12-14 21:57 UTC
 
-Main at: `8e1462e`
+Main at: `bd5d243`
 
 | Source | Critical | High | Medium | Low | Unknown |
 |--------|---------:|-----:|-------:|----:|--------:|
-| PHP · ci4/composer.lock | 0 | 0 | 0 | 0 | 1 |
+| PHP · ci4/composer.lock | 0 | 0 | 5 | 3 | 14 |
 | JavaScript · vue/package-lock.json | 1 | 2 | 5 | 0 | 0 |
-| Image · 4spaces/kubernetes-service-orchestrator:dev | 89 | 121 | 135 | 73 | 1 |
+| Image · 4spaces/kubernetes-service-orchestrator:dev | 90 | 129 | 171 | 83 | 15 |
 
 ## PHP · ci4/composer.lock
 
 *abandoned: vierbergenlars/php-semver*
 
+| Severity | Id | Package | Installed | Fix | Title |
+|----------|----|---------|-----------|-----|-------|
+| medium | [GHSA-hpvq-6rrx-pc47](https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | Malformed bracketed host can bypass host-based checks in guzzlehttp/guzzle |
+| medium | [GHSA-q8h8-pjjq-cq2h](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h) | guzzlehttp/guzzle | 7.15.5 | not <7.16.5 | Malformed proxy URL can silently bypass the configured proxy in guzzlehttp/guzzle |
+| medium | [GHSA-jwvc-hj95-82hh](https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh) | guzzlehttp/psr7 | 2.13.1 | not <2.13.4 | Host Confusion via Incomplete Bracketed Host Validation in guzzlehttp/psr7 |
+| medium | [CVE-2026-140253](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww) | nesbot/carbon | 2.73.0 | not >=1.25.0,<=3.15.1 | CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) |
+| medium | [CVE-2026-141398](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549) | nesbot/carbon | 2.73.0 | not >=2.0.0,<=3.15.1 | isoFormat() and translatedFormat() take quadratic time in the length of the format string |
 
-<details><summary>1 low or unknown</summary>
+<details><summary>17 low or unknown</summary>
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
+| low | [GHSA-fhrc-5gm6-wm85](https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85) | guzzlehttp/guzzle | 7.15.5 | not >=7.3.0,<7.17.1 | Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle |
+| low | [GHSA-gqx6-m769-3x35](https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | URI fragments disclosed in stream handler request targets in guzzlehttp/guzzle |
+| low | [GHSA-q8xj-qg45-4pvq](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq) | guzzlehttp/guzzle | 7.15.5 | not <7.17.4 | Response header lines misread as separate headers in guzzlehttp/guzzle |
+| unknown | [codeigniter4/framework/2026-12-06-1.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pjqh-8… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Auto Routing (Improved) bypasses route filters and access restrictions (see GHSA-pjqh-8mjx-prv5) |
+| unknown | [codeigniter4/framework/2026-12-06-10.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-r6ww-… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Double decoding of URI paths bypasses dot-segment normalization (see GHSA-r6ww-xrh2-fhv4) |
+| unknown | [codeigniter4/framework/2026-12-06-11.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-fwrw-… | codeigniter4/framework | v4.7.6 | not <4.7.7 | SQL injection via positional bind placeholders in backslash-escaped string literals (see GHSA-fwrw-3m6c-cwjh) |
+| unknown | [codeigniter4/framework/2026-12-06-12.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-xvgh-… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Quadratic backtracking in numeric and decimal validation rules can cause denial of service (see GHSA-xvgh-pg9q-6xg7) |
+| unknown | [codeigniter4/framework/2026-12-06-13.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9mvf-… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Oversized Unicode domains can cause denial of service in email validation (see GHSA-9mvf-vfhw-368r) |
+| unknown | [codeigniter4/framework/2026-12-06-2.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-5pj5-5… | codeigniter4/framework | v4.7.6 | not <4.7.7 | View Parser escaping context leak allows cross-site scripting (XSS) (see GHSA-5pj5-5pv5-6237) |
+| unknown | [codeigniter4/framework/2026-12-06-3.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-v2qp-3… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Cross-site scripting in auto_link() via unsafe URL schemes and attribute injection (see GHSA-v2qp-3j3v-5gm5) |
+| unknown | [codeigniter4/framework/2026-12-06-4.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-q5rv-w… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Client IP spoofing via X-Forwarded-For behind trusted proxies (see GHSA-q5rv-ww9h-ff7h) |
+| unknown | [codeigniter4/framework/2026-12-06-5.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-364h-j… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Unauthenticated session forgery through a race in the file session handler (see GHSA-364h-j8x6-x34x) |
+| unknown | [codeigniter4/framework/2026-12-06-6.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-rfhq-c… | codeigniter4/framework | v4.7.6 | not >=4.5.0,<4.7.7 | Method-specific security filters bypassed by non-uppercase HTTP methods (see GHSA-rfhq-c8m5-9pcq) |
+| unknown | [codeigniter4/framework/2026-12-06-7.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pvrx-9… | codeigniter4/framework | v4.7.6 | not <4.7.7 | SMTP command injection via CR/LF in recipient addresses (see GHSA-pvrx-9g2r-72cc) |
+| unknown | [codeigniter4/framework/2026-12-06-8.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-844g-v… | codeigniter4/framework | v4.7.6 | not >=4.3.0,<4.7.7 | SQL injection in deleteBatch() through an inline-escaped WHERE value (see GHSA-844g-vp44-q5q7) |
+| unknown | [codeigniter4/framework/2026-12-06-9.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-c588-m… | codeigniter4/framework | v4.7.6 | not >=4.4.0,<4.7.7 | Wildcard validation may include unvalidated data in getValidated() (see GHSA-c588-m3r4-fr4j) |
 | unknown | [grpc/grpc/2026-10-28-1.yaml](https://github.com/grpc/grpc/security/advisories/GHSA-gvrc-7wf9-p7hg) | grpc/grpc | 1.82.0 | not <1.84.1 | gRPC PHP: bundled CA store trusts compromised eMudhra intermediate CAs |
 
 </details>
@@ -48,6 +71,7 @@ Main at: `8e1462e`
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
 | critical | [CVE-2026-119618](https://avd.aquasec.com/nvd/cve-2026-119618) | apache2 | 2.4.69-r0 | 2.4.71-r0 | httpd:2.4/mod_http2: mod_http2: httpd: Remote code execution in mod_http2 |
+| critical | [CVE-2026-137827](https://avd.aquasec.com/nvd/cve-2026-137827) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: httpd: mod_http2: race condition in host name lookups can lead to heap corruption and possible RCE |
 | critical | [CVE-2026-115560](https://avd.aquasec.com/nvd/cve-2026-115560) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Session serializer mismatch can lead to remote code execution |
 | critical | [CVE-2026-126714](https://avd.aquasec.com/nvd/cve-2026-126714) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Partially overwritten session files can lead to remote code execution |
 | critical | [CVE-2026-129289](https://avd.aquasec.com/nvd/cve-2026-129289) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM request smuggling through an unread HTTP request body) |
@@ -137,8 +161,13 @@ Main at: `8e1462e`
 | critical | [CVE-2026-129289](https://avd.aquasec.com/nvd/cve-2026-129289) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM request smuggling through an unread HTTP request body) |
 | critical | [CVE-2026-129496](https://avd.aquasec.com/nvd/cve-2026-129496) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Timezone cache use-after-free can lead to remote  code execution |
 | high | [CVE-2026-106023](https://avd.aquasec.com/nvd/cve-2026-106023) | apache2 | 2.4.69-r0 | 2.4.71-r0 | mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md |
+| high | [CVE-2026-121991](https://avd.aquasec.com/nvd/cve-2026-121991) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient |
+| high | [CVE-2026-130807](https://avd.aquasec.com/nvd/cve-2026-130807) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_ssl UAF in connection shutdown with HTTP/2 |
+| high | [CVE-2026-138782](https://avd.aquasec.com/nvd/cve-2026-138782) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: mod_http2 method pseudo-header NULL pointer dereference |
+| high | [CVE-2026-141404](https://avd.aquasec.com/nvd/cve-2026-141404) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: mod_http2 assertion in stream setup |
 | high | [CVE-2026-140044](https://avd.aquasec.com/nvd/cve-2026-140044) | busybox | 1.37.0-r31 | 1.37.0-r32 | busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root |
 | high | [CVE-2026-140044](https://avd.aquasec.com/nvd/cve-2026-140044) | busybox-binsh | 1.37.0-r31 | 1.37.0-r32 | busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root |
+| high | [CVE-2026-116591](https://avd.aquasec.com/nvd/cve-2026-116591) | github.com/klauspost/compress | v1.20.1 | 1.20.2 | github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input |
 | high | [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | libcrypto3 | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
 | high | [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | libcrypto3 | 3.5.9-r0 | 3.5.9-r2 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
 | high | [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | libssl3 | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
@@ -256,8 +285,15 @@ Main at: `8e1462e`
 | high | [CVE-2026-128064](https://avd.aquasec.com/nvd/cve-2026-128064) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Mixed-case HTTPS and FTPS URLs can expose data in plaintext |
 | high | [CVE-2026-129291](https://avd.aquasec.com/nvd/cve-2026-129291) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM epoll use-after-free can lead to local  privilege escalation |
 | high | [CVE-2026-129481](https://avd.aquasec.com/nvd/cve-2026-129481) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Use-after-free after interrupted session shutdown |
+| high | [CVE-2026-119373](https://avd.aquasec.com/nvd/cve-2026-119373) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5 |
+| high | [CVE-2026-119374](https://avd.aquasec.com/nvd/cve-2026-119374) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index |
+| high | [CVE-2026-119379](https://avd.aquasec.com/nvd/cve-2026-119379) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Arbitrary code execution via crafted session changesets |
 | high | [CVE-2026-140044](https://avd.aquasec.com/nvd/cve-2026-140044) | ssl_client | 1.37.0-r31 | 1.37.0-r32 | busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root |
+| medium | [CVE-2026-106165](https://avd.aquasec.com/nvd/cve-2026-106165) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_ssl HTTP/2 per-location authentication bypass |
 | medium | [CVE-2026-109163](https://avd.aquasec.com/nvd/cve-2026-109163) | apache2 | 2.4.69-r0 | 2.4.71-r0 | httpd: httpd: Denial of Service via stack-based buffer overflow in mod_vhost_alias |
+| medium | [CVE-2026-128881](https://avd.aquasec.com/nvd/cve-2026-128881) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_authn_socache race conditions |
+| medium | [CVE-2026-136280](https://avd.aquasec.com/nvd/cve-2026-136280) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: event MPM defer_linger_chain UAF |
+| medium | [CVE-2026-137884](https://avd.aquasec.com/nvd/cve-2026-137884) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: mod_http2 mmap() use-after-free |
 | medium | [CVE-2026-97033](https://avd.aquasec.com/nvd/cve-2026-97033) | go | 1.26.10-r0 | 1.26.11-r0 | cmd/go: golang: cmd/go: Arbitrary code execution via unsafe cgo compiler and linker flags |
 | medium | [CVE-2026-97034](https://avd.aquasec.com/nvd/cve-2026-97034) | go | 1.26.10-r0 | 1.26.11-r0 | cmd/go: golang: cmd/go: arbitrary command execution via untrusted GCC spec files |
 | medium | [CVE-2026-97035](https://avd.aquasec.com/nvd/cve-2026-97035) | go | 1.26.10-r0 | 1.26.11-r0 | cmd/go: golang: cmd/go: arbitrary code execution via crafted cgo directives |
@@ -293,6 +329,8 @@ Main at: `8e1462e`
 | medium | [CVE-2026-0990](https://avd.aquasec.com/nvd/cve-2026-0990) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via uncontrolled recursion in XML catalog processing |
 | medium | [CVE-2026-1757](https://avd.aquasec.com/nvd/cve-2026-1757) | libxml2-utils | 2.13.9-r2 | 2.13.9-r5 | libxml2: Memory Leak Leading to Local Denial of Service in xmllint Interactive Shell |
 | medium | [CVE-2026-86137](https://avd.aquasec.com/nvd/cve-2026-86137) | libxml2-utils | 2.13.9-r2 | 2.13.9-r4 | libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup |
+| medium | [CVE-2026-140253](https://avd.aquasec.com/nvd/cve-2026-140253) | nesbot/carbon | 2.73.0 | 3.15.2 | Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration s… |
+| medium | [CVE-2026-141398](https://avd.aquasec.com/nvd/cve-2026-141398) | nesbot/carbon | 2.73.0 | 3.15.2 | Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string |
 | medium | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | openssl | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
 | medium | [CVE-2026-121482](https://avd.aquasec.com/nvd/cve-2026-121482) | openssl | 3.5.9-r0 | 3.5.10-r0 | openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message |
 | medium | [CVE-2026-84786](https://avd.aquasec.com/nvd/cve-2026-84786) | openssl | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing |
@@ -391,12 +429,47 @@ Main at: `8e1462e`
 | medium | [CVE-2026-129292](https://avd.aquasec.com/nvd/cve-2026-129292) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM status endpoint XSS via unescaped user and script fields) |
 | medium | [CVE-2026-129501](https://avd.aquasec.com/nvd/cve-2026-129501) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: Double free during DOM XML serialization) |
 | medium | [CVE-2026-129538](https://avd.aquasec.com/nvd/cve-2026-129538) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: PHP-CGI out-of-bounds read and write during PATH_INFO correction |
+| medium | [CVE-2026-107784](https://avd.aquasec.com/nvd/cve-2026-107784) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Arbitrary file write via tarfile path traversal on Windows |
+| medium | [CVE-2026-115791](https://avd.aquasec.com/nvd/cve-2026-115791) | pyc | 3.14.10-r1 | 3.14.11-r0 | When tarfile or zipfile command line interface (CLI) is used to  decom ... |
+| medium | [CVE-2026-116566](https://avd.aquasec.com/nvd/cve-2026-116566) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Security bypass via null byte truncation in socket.getaddrinfo() |
+| medium | [CVE-2026-119170](https://avd.aquasec.com/nvd/cve-2026-119170) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Cryptographic bypass via improper FIPS algorithm enforcement in hashlib |
+| medium | [CVE-2026-124249](https://avd.aquasec.com/nvd/cve-2026-124249) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers |
+| medium | [CVE-2026-16052](https://avd.aquasec.com/nvd/cve-2026-16052) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Cookie restriction bypass via unescaped semicolons in http.cookies.Morsel |
+| medium | [CVE-2026-107784](https://avd.aquasec.com/nvd/cve-2026-107784) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: python: Arbitrary file write via tarfile path traversal on Windows |
+| medium | [CVE-2026-115791](https://avd.aquasec.com/nvd/cve-2026-115791) | python3 | 3.14.10-r1 | 3.14.11-r0 | When tarfile or zipfile command line interface (CLI) is used to  decom ... |
+| medium | [CVE-2026-116566](https://avd.aquasec.com/nvd/cve-2026-116566) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: python: Security bypass via null byte truncation in socket.getaddrinfo() |
+| medium | [CVE-2026-119170](https://avd.aquasec.com/nvd/cve-2026-119170) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: python: Cryptographic bypass via improper FIPS algorithm enforcement in hashlib |
+| medium | [CVE-2026-124249](https://avd.aquasec.com/nvd/cve-2026-124249) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers |
+| medium | [CVE-2026-16052](https://avd.aquasec.com/nvd/cve-2026-16052) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: python: Cookie restriction bypass via unescaped semicolons in http.cookies.Morsel |
+| medium | [CVE-2026-107784](https://avd.aquasec.com/nvd/cve-2026-107784) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Arbitrary file write via tarfile path traversal on Windows |
+| medium | [CVE-2026-115791](https://avd.aquasec.com/nvd/cve-2026-115791) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | When tarfile or zipfile command line interface (CLI) is used to  decom ... |
+| medium | [CVE-2026-116566](https://avd.aquasec.com/nvd/cve-2026-116566) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Security bypass via null byte truncation in socket.getaddrinfo() |
+| medium | [CVE-2026-119170](https://avd.aquasec.com/nvd/cve-2026-119170) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Cryptographic bypass via improper FIPS algorithm enforcement in hashlib |
+| medium | [CVE-2026-124249](https://avd.aquasec.com/nvd/cve-2026-124249) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers |
+| medium | [CVE-2026-16052](https://avd.aquasec.com/nvd/cve-2026-16052) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Cookie restriction bypass via unescaped semicolons in http.cookies.Morsel |
+| medium | [CVE-2026-107784](https://avd.aquasec.com/nvd/cve-2026-107784) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: python: Arbitrary file write via tarfile path traversal on Windows |
+| medium | [CVE-2026-115791](https://avd.aquasec.com/nvd/cve-2026-115791) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | When tarfile or zipfile command line interface (CLI) is used to  decom ... |
+| medium | [CVE-2026-116566](https://avd.aquasec.com/nvd/cve-2026-116566) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: python: Security bypass via null byte truncation in socket.getaddrinfo() |
+| medium | [CVE-2026-119170](https://avd.aquasec.com/nvd/cve-2026-119170) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: python: Cryptographic bypass via improper FIPS algorithm enforcement in hashlib |
+| medium | [CVE-2026-124249](https://avd.aquasec.com/nvd/cve-2026-124249) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: Python: Unauthorized cross-domain cookie deletion via expired Set-Cookie headers |
+| medium | [CVE-2026-16052](https://avd.aquasec.com/nvd/cve-2026-16052) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: python: Cookie restriction bypass via unescaped semicolons in http.cookies.Morsel |
+| medium | [CVE-2026-119371](https://avd.aquasec.com/nvd/cve-2026-119371) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of Service via stack exhaustion from deeply nested Common Table Expressions |
+| medium | [CVE-2026-119372](https://avd.aquasec.com/nvd/cve-2026-119372) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of Service via use-after-free in full-text search |
+| medium | [CVE-2026-119375](https://avd.aquasec.com/nvd/cve-2026-119375) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Information disclosure via undersized WAL page size |
+| medium | [CVE-2026-119376](https://avd.aquasec.com/nvd/cve-2026-119376) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of Service via stack exhaustion from chained COLLATE operators |
+| medium | [CVE-2026-119378](https://avd.aquasec.com/nvd/cve-2026-119378) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of Service via use-after-free in R-Tree extension |
+| medium | [CVE-2026-119591](https://avd.aquasec.com/nvd/cve-2026-119591) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Denial of Service via stack exhaustion in countOfViewOptimization() |
 | medium | [CVE-2026-97054](https://avd.aquasec.com/nvd/cve-2026-97054) | stdlib | v1.27.3 | 1.26.11, 1.27.4 | net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests |
 
-<details><summary>74 low or unknown</summary>
+<details><summary>98 low or unknown</summary>
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
+| low | [CVE-2026-130902](https://avd.aquasec.com/nvd/cve-2026-130902) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: htcacheclean escalations of privileges |
+| low | [CVE-2026-135118](https://avd.aquasec.com/nvd/cve-2026-135118) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_authnz_ldap incorrect authorization with "AuthLDAPCompareDNOnServer  ON" and "Require ldap-dn" |
+| low | [CVE-2026-138785](https://avd.aquasec.com/nvd/cve-2026-138785) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: mod_http2 race condition in allocator |
+| low | [CVE-2026-140065](https://avd.aquasec.com/nvd/cve-2026-140065) | apache2 | 2.4.69-r0 | 2.4.72-r0 | httpd: mod_ssl per-directory SSLVerifyDepth bypass |
+| low | [CVE-2026-58577](https://avd.aquasec.com/nvd/cve-2026-58577) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: mod_http2 Use-After-Free in nghttp2 user_data |
 | low | [CVE-2026-107493](https://avd.aquasec.com/nvd/cve-2026-107493) | libcrypto3 | 3.5.9-r0 | 3.5.9-r2 | openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex |
 | low | [CVE-2026-120666](https://avd.aquasec.com/nvd/cve-2026-120666) | libcrypto3 | 3.5.9-r0 | 3.5.10-r0 | openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV |
 | low | [CVE-2026-84785](https://avd.aquasec.com/nvd/cve-2026-84785) | libcrypto3 | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering |
@@ -470,6 +543,25 @@ Main at: `8e1462e`
 | low | [CVE-2026-15353](https://avd.aquasec.com/nvd/cve-2026-15353) | php85-xmlwriter | 8.5.12-r0 | 8.5.13-r0 | php: SOAP information disclosure through malformed array dimensions) |
 | low | [CVE-2026-129506](https://avd.aquasec.com/nvd/cve-2026-129506) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: SOAP use-after-free when processing DTD entity references |
 | low | [CVE-2026-15353](https://avd.aquasec.com/nvd/cve-2026-15353) | php85-zip | 8.5.12-r0 | 8.5.13-r0 | php: SOAP information disclosure through malformed array dimensions) |
+| low | [CVE-2026-115559](https://avd.aquasec.com/nvd/cve-2026-115559) | pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Response injection in imaplib via unpurged buffer during STARTTLS |
+| low | [CVE-2026-115559](https://avd.aquasec.com/nvd/cve-2026-115559) | python3 | 3.14.10-r1 | 3.14.11-r0 | python: python: Response injection in imaplib via unpurged buffer during STARTTLS |
+| low | [CVE-2026-115559](https://avd.aquasec.com/nvd/cve-2026-115559) | python3-pyc | 3.14.10-r1 | 3.14.11-r0 | python: python: Response injection in imaplib via unpurged buffer during STARTTLS |
+| low | [CVE-2026-115559](https://avd.aquasec.com/nvd/cve-2026-115559) | python3-pycache-pyc0 | 3.14.10-r1 | 3.14.11-r0 | python: python: Response injection in imaplib via unpurged buffer during STARTTLS |
+| low | [CVE-2026-119377](https://avd.aquasec.com/nvd/cve-2026-119377) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Authorization bypass via USING clause in JOIN queries |
+| unknown | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | go | 1.26.10-r0 | 1.26.12-r0 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| unknown | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | go | 1.26.10-r0 | 1.26.12-r0 | A malicious backend returning a very large number of trailers could ca ... |
+| unknown | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | go | 1.26.10-r0 | 1.26.12-r0 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
+| unknown | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | go | 1.26.10-r0 | 1.26.12-r0 | A Content-Disposition header containing a small field and/or file name ... |
+| unknown | [CVE-2026-97050](https://avd.aquasec.com/nvd/cve-2026-97050) | go | 1.26.10-r0 | 1.26.12-r0 | When using the ReportErrorsWithLegacySemantics(true) option (always se ... |
+| unknown | [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | go | 1.26.10-r0 | 1.26.12-r0 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
 | unknown | GO-2026-5932 | golang.org/x/crypto | v0.58.0 | 0.58.1-0.20261009181718-2f1f834330b2 | The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues |
+| unknown | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | golang.org/x/net | v0.62.0 | 0.64.0 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| unknown | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | golang.org/x/net | v0.62.0 | 0.64.0 | A malicious backend returning a very large number of trailers could ca ... |
+| unknown | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | Conversion of Unicode hostnames to ASCII did not limit the maximum siz ... |
+| unknown | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
+| unknown | [CVE-2026-97048](https://avd.aquasec.com/nvd/cve-2026-97048) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | A maliciously-crafted Content-Type or Content-Disposition header could ... |
+| unknown | [CVE-2026-97049](https://avd.aquasec.com/nvd/cve-2026-97049) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | A Content-Disposition header containing a small field and/or file name ... |
+| unknown | [CVE-2026-97050](https://avd.aquasec.com/nvd/cve-2026-97050) | stdlib | v1.27.3 | 1.27.5 | When using the ReportErrorsWithLegacySemantics(true) option (always se ... |
+| unknown | [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
 
 </details>
