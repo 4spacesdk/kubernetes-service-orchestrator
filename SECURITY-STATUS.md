@@ -5,15 +5,15 @@ found by `composer audit`, `npm audit` and [Trivy](https://trivy.dev). A release
 this file as it was when it was tagged. Written every week by
 [a scheduled workflow](.github/workflows/security-status.yml) - do not edit by hand.
 
-Updated: 2026-12-21 12:33 UTC
+Updated: 2026-12-28 13:52 UTC
 
-Main at: `0c9a126`
+Main at: `bed2fbf`
 
 | Source | Critical | High | Medium | Low | Unknown |
 |--------|---------:|-----:|-------:|----:|--------:|
-| PHP · ci4/composer.lock | 0 | 1 | 5 | 5 | 14 |
-| JavaScript · vue/package-lock.json | 2 | 2 | 6 | 0 | 0 |
-| Image · 4spaces/kubernetes-service-orchestrator:dev | 90 | 148 | 186 | 86 | 2 |
+| PHP · ci4/composer.lock | 0 | 1 | 10 | 6 | 14 |
+| JavaScript · vue/package-lock.json | 2 | 3 | 6 | 0 | 0 |
+| Image · 4spaces/kubernetes-service-orchestrator:dev | 91 | 149 | 185 | 86 | 6 |
 
 ## PHP · ci4/composer.lock
 
@@ -21,20 +21,26 @@ Main at: `0c9a126`
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
-| high | [GHSA-jxpx-53gf-mvvw](https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw) | guzzlehttp/guzzle | 7.15.5 | not >=7.0.0,<7.19.1 | Proxy request header used as the HTTP proxy on CLI application servers in guzzlehttp/guzzle |
-| medium | [GHSA-hpvq-6rrx-pc47](https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | Malformed bracketed host can bypass host-based checks in guzzlehttp/guzzle |
-| medium | [GHSA-q8h8-pjjq-cq2h](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h) | guzzlehttp/guzzle | 7.15.5 | not <7.16.5 | Malformed proxy URL can silently bypass the configured proxy in guzzlehttp/guzzle |
-| medium | [GHSA-jwvc-hj95-82hh](https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh) | guzzlehttp/psr7 | 2.13.1 | not <2.13.4 | Host Confusion via Incomplete Bracketed Host Validation in guzzlehttp/psr7 |
+| high | [GHSA-jxpx-53gf-mvvw](https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw) | guzzlehttp/guzzle | 7.15.5 | not >=7.0.0,<7.19.1 | Proxy request header used as the HTTP proxy on CLI application servers |
+| medium | [CVE-2026-145047](https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | Malformed bracketed host can bypass host-based checks |
+| medium | [CVE-2026-145603](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h) | guzzlehttp/guzzle | 7.15.5 | not <7.16.5 | Malformed proxy URL can silently bypass the configured proxy |
+| medium | [GHSA-jwvc-hj95-82hh](https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh) | guzzlehttp/psr7 | 2.13.1 | not <2.13.4 | Host confusion via incomplete bracketed host validation |
+| medium | [GHSA-jc37-9g3x-w3p6](https://github.com/KnpLabs/php-github-api/security/advisories/GHSA-jc37-9g3x-w3p6) | knplabs/github-api | v3.16.1 | not <=3.16.1 | Authentication sent to origins other than the GitHub API |
+| medium | [GHSA-mv4f-4h5g-62q7](https://github.com/KnpLabs/php-github-api/security/advisories/GHSA-mv4f-4h5g-62q7) | knplabs/github-api | v3.16.1 | not <=3.16.1 | Path traversal through unencoded URL path parameters allows API requests to be redirected to other resources |
 | medium | [CVE-2026-140253](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww) | nesbot/carbon | 2.73.0 | not >=1.25.0,<=3.15.1 | CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string) |
 | medium | [CVE-2026-141398](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549) | nesbot/carbon | 2.73.0 | not >=2.0.0,<=3.15.1 | isoFormat() and translatedFormat() take quadratic time in the length of the format string |
+| medium | [GHSA-5cvh-686p-h46c](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5cvh-686p-h46c) | nesbot/carbon | 2.73.0 | not <3.17.0 | Quadratic CPU time in Carbon::translateTimeString() when parsing long localized dates and durations |
+| medium | [GHSA-c864-42vw-6fh2](https://github.com/php-http/client-common/security/advisories/GHSA-c864-42vw-6fh2) | php-http/client-common | 2.7.3 | not <=2.8.0 | CookiePlugin accepts Set-Cookie headers for unrelated domains |
+| medium | [GHSA-3586-q26c-8wh6](https://github.com/php-http/message/security/advisories/GHSA-3586-q26c-8wh6) | php-http/message | 1.16.2 | not <=1.16.2 | Cookie::matchDomain() matches unrelated domains, which can leak cookies |
 
-<details><summary>19 low or unknown</summary>
+<details><summary>20 low or unknown</summary>
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
-| low | [GHSA-fhrc-5gm6-wm85](https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85) | guzzlehttp/guzzle | 7.15.5 | not >=7.3.0,<7.17.1 | Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle |
-| low | [GHSA-gqx6-m769-3x35](https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | URI fragments disclosed in stream handler request targets in guzzlehttp/guzzle |
-| low | [GHSA-q8xj-qg45-4pvq](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq) | guzzlehttp/guzzle | 7.15.5 | not <7.17.4 | Response header lines misread as separate headers in guzzlehttp/guzzle |
+| low | [CVE-2026-145096](https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35) | guzzlehttp/guzzle | 7.15.5 | not <7.16.3 | URI fragments disclosed in stream handler request targets |
+| low | [CVE-2026-156108](https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85) | guzzlehttp/guzzle | 7.15.5 | not >=7.3.0,<7.17.1 | Proxy credentials disclosed to tunneled origins by the stream handler |
+| low | [GHSA-q8xj-qg45-4pvq](https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq) | guzzlehttp/guzzle | 7.15.5 | not <7.17.4 | Response header lines misread as separate headers |
+| low | [GHSA-3hfg-7jjg-93f8](https://github.com/CarbonPHP/carbon/security/advisories/GHSA-3hfg-7jjg-93f8) | nesbot/carbon | 2.73.0 | not <3.17.0 | CarbonInterval::createFromFormat() takes quadratic time in format/interval length (CPU exhaustion) — residual sibling o… |
 | low | [GHSA-3jfq-76j9-qmgg](https://github.com/phpdotenv/phpdotenv/security/advisories/GHSA-3jfq-76j9-qmgg) | vlucas/phpdotenv | v5.7.0 | not >=4.0.0,<5.8.1 | Nested variable references can consume excessive CPU time in vlucas/phpdotenv |
 | low | [GHSA-v37r-475v-c294](https://github.com/phpdotenv/phpdotenv/security/advisories/GHSA-v37r-475v-c294) | vlucas/phpdotenv | v5.7.0 | not >=3.0.0,<5.8.1 | Multiline values can consume excessive CPU time in vlucas/phpdotenv |
 | unknown | [codeigniter4/framework/2026-12-06-1.yaml](https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pjqh-8… | codeigniter4/framework | v4.7.6 | not <4.7.7 | Auto Routing (Improved) bypasses route filters and access restrictions (see GHSA-pjqh-8mjx-prv5) |
@@ -60,10 +66,11 @@ Main at: `0c9a126`
 |----------|----|---------|-----------|-----|-------|
 | critical | [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) | cross-spawn | 7.0.6 | not >=7.0.0 <7.1.0 | cross-spawn: Command injection on Windows when spawning batch files |
 | critical | [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) | vite | 8.3.6 | not >=8.3.0 <8.3.7 | Vite: Network-exposed development server permits remote code execution |
+| high | [GHSA-6746-99mh-37fc](https://github.com/advisories/GHSA-6746-99mh-37fc) | axios | 1.20.0 | not >=1.7.6 <1.21.0 | axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup |
 | high | [GHSA-m6qr-m48x-3xhh](https://github.com/advisories/GHSA-m6qr-m48x-3xhh) | cross-spawn | 7.0.6 | not >=7.0.4 <7.1.0 | cross-spawn: Argument injection on Windows via backslashes before a double quote |
 | high | [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f) | cross-spawn | 7.0.6 | not >=7.0.0 <7.1.1 | cross-spawn: Command injection on Windows when the command is not a plain program name or path |
+| medium | [GHSA-26pv-57r2-4g6r](https://github.com/advisories/GHSA-26pv-57r2-4g6r) | axios | 1.20.0 | not >=1.0.0 <1.22.0 | Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL |
 | medium | [GHSA-3g3m-2fjr-6pw4](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4) | glob | 11.1.0 | not >=9.0.0 <13.0.7 | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal |
-| medium | [GHSA-c6wh-w8c3-cv3g](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g) | glob | 11.1.0 | not <=14.0.5 | Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces |
 | medium | [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4) | minimatch | 10.2.6 | not >=7.4.0 <=11.0.7 | minimatch: minimatch.escape() output matches more or less than the literal input |
 | medium | [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249) | minimatch | 10.2.6 | not >=7.0.0 <11.0.1 | minimatch has potential denial of service via globparts amplification |
 | medium | [GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6) | semver | 6.3.1 | not >=6.0.0 <6.3.2 | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing |
@@ -77,6 +84,7 @@ Main at: `0c9a126`
 |----------|----|---------|-----------|-----|-------|
 | critical | [CVE-2026-119618](https://avd.aquasec.com/nvd/cve-2026-119618) | apache2 | 2.4.69-r0 | 2.4.71-r0 | httpd:2.4/mod_http2: mod_http2: httpd: Remote code execution in mod_http2 |
 | critical | [CVE-2026-137827](https://avd.aquasec.com/nvd/cve-2026-137827) | apache2 | 2.4.69-r0 | 2.4.72-r0 | mod_http2: httpd: mod_http2: race condition in host name lookups can lead to heap corruption and possible RCE |
+| critical | [CVE-2026-58016](https://avd.aquasec.com/nvd/cve-2026-58016) | glib | 2.88.1-r1 | 2.88.4-r1 | glib: integer underflow in gio/gdbusintrospection.c via "g_dbus_node_info_new_for_xml" |
 | critical | [CVE-2026-115560](https://avd.aquasec.com/nvd/cve-2026-115560) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Session serializer mismatch can lead to remote code execution |
 | critical | [CVE-2026-126714](https://avd.aquasec.com/nvd/cve-2026-126714) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: Partially overwritten session files can lead to remote code execution |
 | critical | [CVE-2026-129289](https://avd.aquasec.com/nvd/cve-2026-129289) | php85-apache2 | 8.5.12-r0 | 8.5.13-r0 | php: PHP-FPM request smuggling through an unread HTTP request body) |
@@ -184,6 +192,7 @@ Main at: `0c9a126`
 | high | [CVE-2026-97053](https://avd.aquasec.com/nvd/cve-2026-97053) | go | 1.26.10-r0 | 1.26.12-r0 | Under certain circumstances, an HTTPS proxy could observe the content  ... |
 | high | [CVE-2026-97044](https://avd.aquasec.com/nvd/cve-2026-97044) | golang.org/x/net | v0.62.0 | 0.64.0 | net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion |
 | high | [CVE-2026-137717](https://avd.aquasec.com/nvd/cve-2026-137717) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Denial of Service via KDC stack exhaustion |
+| high | [CVE-2026-144713](https://avd.aquasec.com/nvd/cve-2026-144713) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Unauthorized access via improper auth_to_local principal matching |
 | high | [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | libcrypto3 | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
 | high | [CVE-2026-124709](https://avd.aquasec.com/nvd/cve-2026-124709) | libcrypto3 | 3.5.9-r0 | 3.5.9-r2 | openssl: openssl: Denial of Service via memory leak in QUIC stream handling |
 | high | [CVE-2026-107494](https://avd.aquasec.com/nvd/cve-2026-107494) | libssl3 | 3.5.9-r0 | 3.5.10-r0 | openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing |
@@ -340,7 +349,6 @@ Main at: `0c9a126`
 | medium | [CVE-2026-131917](https://avd.aquasec.com/nvd/cve-2026-131917) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Denial of Service via password-change service ping-pong loop |
 | medium | [CVE-2026-131918](https://avd.aquasec.com/nvd/cve-2026-131918) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Unauthorized ticket parameter modification via skipped authenticator checksum validation |
 | medium | [CVE-2026-138338](https://avd.aquasec.com/nvd/cve-2026-138338) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Account lockout bypass via multiple PA-DATA elements |
-| medium | [CVE-2026-144713](https://avd.aquasec.com/nvd/cve-2026-144713) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an atta ... |
 | medium | [CVE-2026-144714](https://avd.aquasec.com/nvd/cve-2026-144714) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Denial of service via excessive memory consumption during cross-realm principal lookup |
 | medium | [CVE-2026-144716](https://avd.aquasec.com/nvd/cve-2026-144716) | krb5-libs | 1.22.3-r0 | 1.22.4-r0 | krb5: krb5: Information disclosure via principal impersonation in iprop service |
 | medium | [CVE-2026-107496](https://avd.aquasec.com/nvd/cve-2026-107496) | libcrypto3 | 3.5.9-r0 | 3.5.9-r1 | openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption |
@@ -500,7 +508,7 @@ Main at: `0c9a126`
 | medium | [CVE-2026-97047](https://avd.aquasec.com/nvd/cve-2026-97047) | stdlib | v1.27.3 | 1.26.12, 1.27.5 | A malicious backend returning a very large number of trailers could ca ... |
 | medium | [CVE-2026-97054](https://avd.aquasec.com/nvd/cve-2026-97054) | stdlib | v1.27.3 | 1.26.11, 1.27.4 | net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests |
 
-<details><summary>88 low or unknown</summary>
+<details><summary>92 low or unknown</summary>
 
 | Severity | Id | Package | Installed | Fix | Title |
 |----------|----|---------|-----------|-----|-------|
@@ -591,6 +599,10 @@ Main at: `0c9a126`
 | low | [CVE-2026-119377](https://avd.aquasec.com/nvd/cve-2026-119377) | sqlite-libs | 3.53.4-r0 | 3.54.1-r0 | sqlite: sqlite: Authorization bypass via USING clause in JOIN queries |
 | low | [CVE-2025-60876](https://avd.aquasec.com/nvd/cve-2025-60876) | ssl_client | 1.37.0-r31 | 1.37.0-r35 | busybox: BusyBox wget: HTTP request-target allows header injection |
 | unknown | GO-2026-5932 | golang.org/x/crypto | v0.58.0 | 0.58.1-0.20261009181718-2f1f834330b2 | The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues |
-| unknown | [CVE-2026-155441](https://avd.aquasec.com/nvd/cve-2026-155441) | krb5-libs | 1.22.3-r0 | 1.22.5-r0 | Title Not Available |
+| unknown | [CVE-2026-145047](https://avd.aquasec.com/nvd/cve-2026-145047) | guzzlehttp/guzzle | 7.15.5 | 7.16.3 | Guzzle (guzzlehttp/guzzle) before 7.16.3 accepts bracketed request URI ... |
+| unknown | [CVE-2026-145096](https://avd.aquasec.com/nvd/cve-2026-145096) | guzzlehttp/guzzle | 7.15.5 | 7.16.3, 8.5.2 | Guzzle before 7.16.3 and 8.5.2 contains an information disclosure vuln ... |
+| unknown | [CVE-2026-145603](https://avd.aquasec.com/nvd/cve-2026-145603) | guzzlehttp/guzzle | 7.15.5 | 7.16.5, 8.5.4 | Guzzle before 7.16.5 and 8.5.4 contains a proxy bypass vulnerability i ... |
+| unknown | [CVE-2026-156108](https://avd.aquasec.com/nvd/cve-2026-156108) | guzzlehttp/guzzle | 7.15.5 | 8.6.1, 7.17.1 | Guzzle 7.3.0 before 7.17.1 and 8.0.0 before 8.6.1 contains an informat ... |
+| unknown | [CVE-2026-155441](https://avd.aquasec.com/nvd/cve-2026-155441) | krb5-libs | 1.22.3-r0 | 1.22.5-r0 | In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker ca ... |
 
 </details>
